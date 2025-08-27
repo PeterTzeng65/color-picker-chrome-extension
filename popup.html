@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Color Picker</h1>
+        
+        <div class="picker-section">
+            <button id="pickColorBtn" class="pick-btn">
+                <span class="icon">🎨</span>
+                選取顏色
+            </button>
+        </div>
+        
+        <div class="color-display" id="colorDisplay">
+            <div class="color-preview" id="colorPreview"></div>
+            <div class="color-info">
+                <div class="color-value">
+                    <label>HEX:</label>
+                    <input type="text" id="hexValue" readonly>
+                    <button class="copy-btn" data-target="hexValue">複製</button>
+                </div>
+                <div class="color-value">
+                    <label>RGB:</label>
+                    <input type="text" id="rgbValue" readonly>
+                    <button class="copy-btn" data-target="rgbValue">複製</button>
+                </div>
+                <div class="color-value">
+                    <label>HSL:</label>
+                    <input type="text" id="hslValue" readonly>
+                    <button class="copy-btn" data-target="hslValue">複製</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="history-section">
+            <h3>顏色歷史</h3>
+            <div class="color-history" id="colorHistory"></div>
+            <button id="clearHistory" class="clear-btn">清除歷史</button>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
